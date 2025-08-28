@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <section class="hero">
+    <div class="hero-content">
+      <img src="img/logo.png" alt="hotell logo" class="logo">
+      <h1>HOTELL</h1>
+    </div>
+  </section>
+    <div class="container">
+        <header>
+            <h2>Boka rum</h2>
+        </header>
+
+        <div class="topnav">
+  <a class="active" href="index.html">Startsida</a>
+  <a href="boka.html">Boka</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="meny.html">Matsedel</a>
+</div>
+        <main>
+    <form>
+    <fieldset>
+        <label for="first-name">Förnamn:</label>
+        <input type="text" id="first-name">
+        <label for="last-name">Efternamn:</label>
+        <input type="text" id="last-name"> 
+
+       <label for="email">*E-post:</label>
+       <input type="email" id="email" name="email" placeholder="din-epost@exempel.se" required>        
+       <label>Ankomstdatum <input type="date" name="bookdate"></label>
+        <label for="date">Antal nätter</label>
+         <input type="number" id="date" name="date" min="1" max="30" step="1" required>
+         <label for="text">Övrig info</label>
+        <textarea id="text" name="text" rows="8" minlength="1" maxlength="200" placeholder="Skriv här.."></textarea>
+        <button type="Submit"> Boka</button>
+    </fieldset>
+    </form>
+        </main>
+
+        <footer>
+         <p>HOTELL | Kalasgatan 1 | Malmö | +46 789 34 34 34</p>
+        </footer>
+</div>
+
+</body>
+
+</html>
